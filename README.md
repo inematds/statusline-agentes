@@ -24,6 +24,24 @@ Cada barra usa os campos nativos do seu agente. O aviso do Codex lê o mesmo arq
 
 O [playbook](PLAYBOOK.md) mostra como instalar, testar e recuperar a configuração. O kit fica neste repositório.
 
+## O que vem no kit
+
+Este kit serve para você ver o contexto e os limites do Codex e do Claude Code no terminal e saber, no fim da tarefa, o que vem a seguir e se pode fechar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Instalador](instalar.py)**: configura as barras, o aviso e a passagem de sessão, e guarda cópia das configurações que altera.
+- **[Barra do Claude Code](barra_claude.py)**: mostra projeto, ramo do Git, modelo, contexto livre e uso dos limites de 5 horas e da semana.
+- **[Barra do Codex](instalar.py)**: liga no rodapé do Codex os campos de projeto, ramo, modelo, contexto e limites, se você ainda não escolheu os seus.
+- **[Aviso de fechamento no Codex](avisos_terminal.py)**: entrega ao Codex, ao abrir a sessão no terminal, a sua regra de aviso final. O texto da regra vem de outro projeto.
+- **[Passagem de sessão](skills/session-handoff/SKILL.md)**: orienta a IA a resumir decisões, pendências e próxima ação, para uma sessão nova continuar o trabalho.
+
+**O que vem junto**
+
+- **[Gravador do resumo](skills/session-handoff/scripts/handoff-grava.py)**: salva cada resumo com data, mantém a lista de trabalhos abertos e confere se o projeto mudou desde então.
+- **[Manual passo a passo](PLAYBOOK.md)**: ensina a preparar a regra, testar em pasta temporária, instalar no seu perfil e desfazer a mudança.
+- **[Testes automáticos](tests/test_instalacao.py)**: confere, em perfis temporários, a instalação, as barras, o aviso e se o que você já tinha foi mantido.
+
 ## Instalação técnica
 
 Use Linux, Python 3.11 ou posterior, o Codex CLI e, para a segunda barra, o Claude Code. Escolha o mesmo arquivo de regra que o Claude já usa, ou siga o [playbook](PLAYBOOK.md) para preparar a regra compartilhada. Na raiz deste kit, substitua o caminho pelo seu.

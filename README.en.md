@@ -26,6 +26,24 @@ The [Playbook](PLAYBOOK.md) shows how to install, test, and restore the configur
 
 The Playbook is in Portuguese.
 
+## What’s in the kit
+
+This kit helps you see the context and limits for Codex and Claude Code in the terminal and know, at the end of the task, what comes next and whether you can close the terminal. Here’s what you get:
+
+**The main parts**
+
+- **[Installer](instalar.py)**: configures the status bars, the notice, and the session handoff, and keeps a backup of the settings it changes.
+- **[Claude Code status bar](barra_claude.py)**: shows the project, Git branch, model, free context, and usage of the 5-hour and weekly limits.
+- **[Codex status bar](instalar.py)**: turns on the project, branch, model, context, and limits fields in the Codex footer, if you haven't chosen your own yet.
+- **[Wrap-up notice in Codex](avisos_terminal.py)**: gives Codex your wrap-up rule when the terminal session starts. The rule text comes from another project.
+- **[Session handoff (in Portuguese)](skills/session-handoff/SKILL.md)**: guides the AI to summarize decisions, open items, and the next action, so a new session can continue the work.
+
+**What else is included**
+
+- **[Summary recorder](skills/session-handoff/scripts/handoff-grava.py)**: saves each summary with a date, keeps the list of open work, and checks whether the project has changed since then.
+- **[Step-by-step manual (in Portuguese)](PLAYBOOK.md)**: teaches you how to prepare the rule, test in a temporary folder, install to your profile, and undo the change.
+- **[Automated tests](tests/test_instalacao.py)**: check, in temporary profiles, the installation, the status bars, the notice, and whether what you already had was kept.
+
 ## Technical setup
 
 Use Linux, Python 3.11 or later, the Codex CLI, and Claude Code for the second status bar. Choose the same rule file Claude already uses or follow the [playbook](PLAYBOOK.md) to set up the shared rule. From the root of this kit, replace the path with your own.

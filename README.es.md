@@ -24,6 +24,24 @@ Cada barra usa los campos nativos de su agente. El aviso de cierre de Codex lee 
 
 El [Playbook](PLAYBOOK.md) explica cómo instalar, probar y restaurar la configuración. El Playbook está en portugués. El kit está en este repositorio.
 
+## Qué incluye el kit
+
+Este kit te ayuda a ver el contexto y los límites de Codex y Claude Code en el terminal y a saber, al final de la tarea, qué viene después y si puedes cerrar. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Instalador](instalar.py)**: configura las barras, el aviso y el traspaso de sesión, y guarda una copia de las configuraciones que modifica.
+- **[Barra de Claude Code](barra_claude.py)**: muestra el proyecto, la rama de Git, el modelo, el contexto libre y el uso de los límites de 5 horas y de la semana.
+- **[Barra de Codex](instalar.py)**: activa en la parte inferior de Codex los campos de proyecto, rama, modelo, contexto y límites, si todavía no elegiste los tuyos.
+- **[Aviso de cierre en Codex](avisos_terminal.py)**: entrega a Codex, al abrir la sesión en el terminal, tu regla de aviso final. El texto de la regla viene de otro proyecto.
+- **[Traspaso de sesión (en portugués)](skills/session-handoff/SKILL.md)**: orienta a la IA para que resuma decisiones, pendientes y la próxima acción, de modo que una sesión nueva continúe el trabajo.
+
+**Qué viene incluido**
+
+- **[Grabador del resumen](skills/session-handoff/scripts/handoff-grava.py)**: guarda cada resumen con fecha, mantiene la lista de trabajos abiertos y verifica si el proyecto cambió desde entonces.
+- **[Manual paso a paso (en portugués)](PLAYBOOK.md)**: enseña a preparar la regla, probar en una carpeta temporal, instalar en tu perfil y deshacer el cambio.
+- **[Pruebas automáticas](tests/test_instalacao.py)**: verifican, en perfiles temporales, la instalación, las barras, el aviso y si lo que ya tenías se mantuvo.
+
 ## Instalación técnica
 
 Usa Linux, Python 3.11 o posterior, la CLI de Codex y, para la segunda barra, Claude Code. Elige el mismo archivo de reglas que ya usa Claude o sigue el [playbook](PLAYBOOK.md) para preparar la regla compartida. Desde la raíz de este kit, sustituye la ruta por la tuya.

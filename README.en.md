@@ -26,6 +26,14 @@ The [Playbook](PLAYBOOK.md) shows how to install, test, and restore the configur
 
 The Playbook is in Portuguese.
 
+## How much it costs
+
+The guide and the kit are free. You need to already have access to Codex or Claude Code: check the pricing on the official website. The status bars don't use any AI. The end-of-task notice and the session summary use a little of your plan's limit. The kit doesn't charge for usage.
+
+- **🧠 AI:** Reads the wrap-up rule, writes the notice at the end of the task, and summarizes the session when you ask. This uses your plan's limit.
+- **⚙️ Software, no AI:** The installer, the status bars, the tests, and the summary recorder run on your computer, without using any AI.
+- **🔌 External service:** No AI API. If the project is on GitHub, the summary recorder can check there whether it's public or private. The kit doesn't charge for this.
+
 ## What’s in the kit
 
 This kit helps you see the context and limits for Codex and Claude Code in the terminal and know, at the end of the task, what comes next and whether you can close the terminal. Here’s what you get:

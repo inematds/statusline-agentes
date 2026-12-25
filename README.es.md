@@ -24,6 +24,14 @@ Cada barra usa los campos nativos de su agente. El aviso de cierre de Codex lee 
 
 El [Playbook](PLAYBOOK.md) explica cómo instalar, probar y restaurar la configuración. El Playbook está en portugués. El kit está en este repositorio.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas tener acceso a Codex o a Claude Code: revisa el precio en el sitio oficial. Las barras no gastan IA. El aviso final y el resumen de la sesión usan un poco del límite de tu plan. El kit no cobra por uso.
+
+- **🧠 IA:** Lee la regla de cierre, escribe el aviso al final de la tarea y resume la sesión cuando lo pides. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El instalador, las barras, las pruebas y el grabador del resumen se ejecutan en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Ninguna API de IA. Si el proyecto está en GitHub, el grabador del resumen puede consultar ahí si es público o privado. El kit no cobra por eso.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a ver el contexto y los límites de Codex y Claude Code en el terminal y a saber, al final de la tarea, qué viene después y si puedes cerrar. Para eso, recibes lo siguiente:

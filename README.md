@@ -24,6 +24,14 @@ Cada barra usa os campos nativos do seu agente. O aviso do Codex lê o mesmo arq
 
 O [playbook](PLAYBOOK.md) mostra como instalar, testar e recuperar a configuração. O kit fica neste repositório.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa já ter acesso ao Codex ou ao Claude Code: confira o preço no site oficial. As barras não gastam IA. O aviso final e o resumo da sessão usam um pouco do limite do seu plano. O kit não cobra por uso.
+
+- **🧠 IA:** Lê a regra de fechamento, escreve o aviso no fim da tarefa e resume a sessão quando você pede. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O instalador, as barras, os testes e o gravador do resumo rodam no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Nenhuma API de IA. Se o projeto está no GitHub, o gravador do resumo pode consultar lá se ele é público ou privado. O kit não cobra por isso.
+
 ## O que vem no kit
 
 Este kit serve para você ver o contexto e os limites do Codex e do Claude Code no terminal e saber, no fim da tarefa, o que vem a seguir e se pode fechar. Para isso, você recebe:

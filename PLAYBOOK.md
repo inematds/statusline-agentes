@@ -67,12 +67,13 @@ Use Linux, Python 3.11 ou posterior e Codex CLI. A barra do Claude precisa do Cl
    ```
 
    Se o Codex pedir login, entre com a sua conta antes do teste. Para um hook novo, digite `/hooks` no Codex. Revise o comando de `SessionStart`, confira se ele aponta para o hook deste kit e marque a entrada como confiável. Confira que ela aparece habilitada. O instalador usa `CLAUDE_CONFIG_DIR` ou `~/.claude` para o Claude. Se o `settings.json` já tiver `statusLine`, ele mantém a sua barra e avisa. Para não mexer no Claude, acrescente `--sem-claude`. O instalador também liga a skill `session-handoff` nas duas pastas de skills e mantém uma que já exista com esse nome. `--sem-skill` pula essa parte.
-5. 🧠 Abra uma sessão nova do Codex e outra do Claude Code e peça para rodar `python3 -m unittest discover -s tests -v` na raiz do kit. Confira o rodapé de cada uma e procure o bloco com `Terminei` ou `Falhou`, `Próximo` quando houver, `Sua resposta` quando depender de você e `Situação` na última linha.
+5. 🧠 Abra uma sessão nova do Codex e outra do Claude Code e peça para rodar `python3 -m unittest discover -s tests -v` na raiz do kit. Confira o rodapé de cada uma e procure o bloco com `Terminei` ou `Falhou`, `Próximo` quando houver, `Sua resposta` quando depender de você e `Situação` na última linha. Abaixo de cada pergunta deve vir `▶ CONTINUO sem sua resposta` ou `⏸ PARO E ESPERO sua resposta`.
 
    ```diff
    - Terminei: rodei os testes do kit.
    + Próximo: instalar no perfil habitual após sua decisão.
    ! Sua resposta: qual perfil deve receber a instalação?
+   ! ⏸ PARO E ESPERO sua resposta: nada é instalado até você escolher.
    + Situação: aguardando sua decisão. Pode fechar o terminal.
    ```
 

@@ -6,7 +6,7 @@
 
 ## What it is
 
-See the context and limits of Codex and Claude Code as they work. When you wrap up a task, see what was done, what comes next, what needs your input, and whether you can close the terminal.
+See the context and limits of Codex and Claude Code as they work. When you wrap up a task, see what was done, what comes next, what needs your input, and whether you can close the terminal. Every question also says whether the work stops or continues until you answer.
 
 Each status bar uses its agent’s native fields. The Codex wrap-up notice reads the same file Claude uses through `hook-longrun`. If Claude already has a status bar configured, the kit keeps it.
 

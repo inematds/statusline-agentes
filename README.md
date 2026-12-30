@@ -6,7 +6,7 @@
 
 ## O que é
 
-Veja o contexto e os limites do Codex e do Claude Code enquanto eles trabalham. Ao fechar uma tarefa, saiba o que foi feito, o que vem a seguir, o que depende da sua resposta e se pode fechar o terminal.
+Veja o contexto e os limites do Codex e do Claude Code enquanto eles trabalham. Ao fechar uma tarefa, saiba o que foi feito, o que vem a seguir, o que depende da sua resposta e se pode fechar o terminal. Toda pergunta diz também se o trabalho para ou continua enquanto você não responde.
 
 Cada barra usa os campos nativos do seu agente. O aviso do Codex lê o mesmo arquivo que o Claude usa pelo `hook-longrun`. Se o Claude já tiver uma barra configurada, o kit mantém a sua.
 

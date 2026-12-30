@@ -35,7 +35,7 @@ Use Linux, Python 3.11 ou posterior e Codex CLI. A barra do Claude precisa do Cl
 
    ```bash
    regra_avisos="$HOME/projetos/execucao-longa/regras/avisos-terminal.md"
-   sed -n '/Situação:/p' "$regra_avisos"
+   sed -n '/Situação/p' "$regra_avisos"
    ```
 
    Se o comando não mostrar nada, edite esse arquivo compartilhado. Substitua o item que começa com **Fim da sua parte** pelo texto abaixo e atualize a última linha do exemplo para `+ Situação: aguardando sua decisão. Pode fechar o terminal.` Repita o comando para confirmar a mudança.
@@ -74,7 +74,7 @@ Use Linux, Python 3.11 ou posterior e Codex CLI. A barra do Claude precisa do Cl
    + Próximo: instalar no perfil habitual após sua decisão.
    ! Sua resposta: qual perfil deve receber a instalação?
    ! ⏸ PARO E ESPERO sua resposta: nada é instalado até você escolher.
-   + Situação: aguardando sua decisão. Pode fechar o terminal.
+   + Situação (15:21): aguardando sua decisão. Pode fechar o terminal.
    ```
 
    Diga que o terminal pode ser fechado quando nenhum processo depende dele. Se houver um processo preso à sessão, escreva `! Situação: NÃO feche o terminal` e explique o que ainda depende dela. Uma decisão pendente pode esperar no histórico quando a sessão puder ser retomada.
